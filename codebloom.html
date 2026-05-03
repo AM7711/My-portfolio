@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial scale=1.0"/>
+        <meta name="description" content="codebloom accessibility exercise"/>
+        <link rel="stylesheet" href="styles.css">
+        <title>Accesibility exercise</title>
+    </head>
+    <body>
+        <header>
+            <img src="C:\Users\OBED PC\OneDrive\Documents\codebloomtut\IMAGES\WhatsApp Image 2026-05-03 at 20.39.14.jpeg" alt="" id="logo" height="30px" width="20px">
+            <h1>HTML/CSS EXERCISE</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#student-profile" accesskey="s">PROFILE</a>
+                    </li>
+                    <li>
+                        <a href="#html-query" accesskey="q">HTML</a>
+                    </li>
+                    <li>
+                        <a href="#css" accesskey="q">CSS</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </header>
+        <main>
+<form>
+    <section role="region" aria-labelledby="student-profile">
+        <h2 id="student-profile" class="sp"> Student Profile </h2>
+        <div class="profile">
+            <label for="student-name">Name:</label>
+            <input type="text" id="student-name" name="student-name">
+        </div>
+         <div class="profile">
+            <label for="student-email">E-mail:</label>
+            <input type="email" id="student-email" name="student-email">
+        </div>
+         <div class="profile">
+            <label for="student-birthdate">D.O.B<span class="sr-only">(Date of Birth)</span>:</label>
+            <input Date="text" id="student-birthdate" name="student-birthdate">
+        </div>
+    </section>
+    <section role="region" aria-labelledby="html-queries">
+        <h2 id="html-queries">HTML</h2>
+        <div class="query-block">
+     <P></P>
+        <fieldset class="query" name="html-query-one">
+            <legend>Html is a programming language</legend>
+            <ul class="answers-list">
+                <li> <label for="q1-a1"><input type="radio" name="q1" id="q1-a1" value="False">True</label>
+                </li>
+                <li>
+                    <label for="q1-a2"><input type="radio" name="q1" id="q1-a2" value="False">False</label>
+                </li>    
+            </ul> 
+        </fieldset>
+        </div>
+        <div class="query-block">
+     <P>2</P>
+        <fieldset class="query" name="html-query-two">
+            <legend>Legends can be placed anywhere within a fieldset tag</legend>
+            <ul class="answers-list">
+                <li> <label for="q2-a1"><input type="radio" name="q2" id="q2-a1" value="true">True</label>
+                </li>
+                <li>
+                    <label for="q2-a2"><input type="radio" name="q2" id="q2-a2" value="true">False</label>
+                </li>    
+            </ul> 
+        </fieldset>
+        </div>
+         <div class="query-block">
+     <P>3</P>
+        <fieldset class="query" name="html-query-three">
+            <legend>what is the purpose of a head tag in html</legend>
+            <ul class="answers-list">
+                <li> <label for="q3-a1"><input type="checkbox" name="q3" id="q3-a1" value="correct"> To define the title of a document</label>
+                </li>
+                <li>
+                    <label for="q3-a2"><input type="checkbox" name="q3" id="q3-a2" value="incorrect"> To define the style of a document </label>
+                </li> 
+                 <li>
+                    <label for="q3-a3"><input type="checkbox" name="q3" id="q3-a2" value="incorrect"> To contain  metadata about the HTML document</label>
+            </li>   
+            </ul> 
+        </fieldset>
+        </div>
+    </section>
+    <section role="region" aria-labelledby="css-queries">
+        <h2 id="css-queries"> CSS</h2>
+        <div class="css-row">
+            <div class="query-block">
+                <label for="css-query"> CSS is used to control the layout of a web page ?</label>
+            </div>
+            <div class="answer">
+                <select id="css-query" name="css-query" required>
+                    <option value="">select an option</option>s
+                    <option value="yes">yes</option>
+                     <option value="yes">No</option> 
+                </select>
+            </div>
+             <div class="query-block">
+                <label for="css-query"> Would having two or more ID selectors with the same name cayse a smooth running, and also help the browser target the correct HTML element ?</label>
+            </div>
+            <div class="answer">
+                <select id="css-query" name="css-query" required>
+                    <option value="">select an option</option>
+                    <option value="no">yes</option>
+                     <option value="no">no</option> 
+                </select>
+            </div>
+             <div class="query-block">
+                <label for="css-query"> Do you have any questions?</label>
+            </div>
+            <div class="answer">
+                <textarea cols="25" rows="5" id="css-query" name="css-query" placeholder="A CSS box model is..."></textarea>
+            </div>
+        </div>
+    </section>
+    <button type="submit" class="btn"> Submit</button>
+</form>
+        </main> 
+        <footer>
+            <a href="#"> Codebloom</a><br> Abuja <br>FCT <br>Nigeria
+        </footer>
+    </body>
+</html>
